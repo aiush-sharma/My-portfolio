@@ -4,54 +4,25 @@ import React from "react";
 function Navbar() {
   return (
     <>
-     
-        {/* HEADER / NAVIGATION */}
-        <header className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-          {/* Left Side: Navigation Links */}
-          <nav className="flex items-center gap-8 font-medium text-gray-700">
-            <a href="#home" className="hover:text-red-500 transition-colors">
+      <header className="header w-screen flex justify-around  items-center py-5">
+        <h1 className="logo">Ayush</h1>
+        <nav className="navbar  ">
+          <ul className="links flex gap-5 cursor-pointer  ">
+            <li className="Home hover:text-blue-700 transition-colors duration-200 ease-in-out">
               Home
-            </a>
-            <a href="#about" className="hover:text-red-500 transition-colors">
-              About
-            </a>
-            <a href="#skills" className="hover:text-red-500 transition-colors">
+            </li>
+            <li className="Skills hover:text-blue-700 transition-colors duration-200 ease-in-out">
               Skills
-            </a>
-            <a href="#contact" className="hover:text-red-500 transition-colors">
+            </li>
+            <li className="Contact hover:text-blue-700 transition-colors duration-200 ease-in-out">
               Contact
-            </a>
-          </nav>
-
-          {/* Right Side: Socials & CTA Button */}
-          <div className="flex items-center gap-6">
-            <div className="flex items-center gap-4 text-xl text-gray-800">
-              <a
-                href="https://linkedin.com"
-                target="_blank"
-                rel="noreferrer"
-                className="hover:text-blue-600 transition-colors"
-              >
-                <FaLinkedin />
-              </a>
-              <a
-                href="https://instagram.com"
-                target="_blank"
-                rel="noreferrer"
-                className="hover:text-pink-600 transition-colors"
-              >
-                <FaInstagram />
-              </a>
-            </div>
-            <a
-              href="#cv"
-              className="bg-[#EF4444] hover:bg-[#DC2626] text-white px-5 py-2.5 rounded-full font-medium shadow-sm transition-all transform hover:scale-105 text-sm"
-            >
-              Download CV
-            </a>
-          </div>
-        </header>
-
+            </li>
+          </ul>
+        </nav>
+        <button className="bg-blue-400 px-3 py-1.5 text-white rounded-sm ">
+          Download CV
+        </button>
+      </header>
     </>
   );
 }

@@ -1,44 +1,46 @@
 import React from "react";
-import profilePic from "../assets/profile.png";
+import ProfilePic from "../assets/profile.png";
+import { CiFacebook } from "react-icons/ci";
+import { IoLogoInstagram } from "react-icons/io";
+import { FaGithub } from "react-icons/fa";
+import { IoBag } from "react-icons/io5";
+
 function Home() {
   return (
     <>
-    <main className="max-w-7xl mx-auto px-6 py-20 flex flex-col md:flex-row items-center justify-between gap-12">
-       
-        <div className="flex-1 space-y-6 text-center md:text-left">
-          <h4 className="text-lg md:text-xl font-medium text-gray-600 tracking-wide">
-            Hello, I am <span className="text-gray-900 font-semibold">Ayush</span>
-          </h4>
-          <h1 className="text-5xl md:text-6xl font-black tracking-tight text-gray-900">
-            REACT DEVELOPER
+      <div className="hero flex h-[60vh]  justify-around  w-screen  ">
+        <div className="hero-icons flex flex-col flex-1 text-3xl gap-4 items-center justify-center ">
+          <CiFacebook className="hover:cursor-pointer" />
+          <IoLogoInstagram className="hover:cursor-pointer"></IoLogoInstagram>
+
+          <FaGithub className="hover:cursor-pointer" />
+        </div>
+        <div
+          className="herodescription flex flex-col flex-2
+       justify-center gap-2 
+        "
+        >
+          <h1 className="  text-xl ">
+            Hi,<span className="text-2xl font-bold "> I am Aiush</span>
           </h1>
-          <h3 className="text-xl md:text-2xl font-bold tracking-wider text-gray-500 uppercase">
-            BMC CSIT STUDENT
-          </h3>
-          
-          {/* Increased margin-top via wrapper to give the button breathing room */}
-          <div className="pt-4">
-            <button className="bg-[#EF4444] hover:bg-[#DC2626] text-white px-8 py-3.5 rounded-full font-semibold shadow-md transition-all transform hover:scale-105 tracking-wide">
-              Hire Me
-            </button>
-          </div>
+          <h2 className="text-xl text-black">Frontend Designer (UI/UX)</h2>
+          <p className="text-lg ">
+        I turn complex designs into pixel-perfect, responsive web apps. Having worked across multiple languages, I focus on writing adaptable code that just works.
+          </p>
+          <button className="bg-blue-600 px-3 py-2.5 mt-8 w-40 text-white rounded-sm flex justify-center items-center gap-2 ">
+            Hire Me <IoBag></IoBag>
+          </button>
         </div>
-
-        {/* Right Column: Profile Image */}
-        <div className="flex-1 flex justify-center md:justify-end">
-          <div className="relative w-80 h-80 md:w-96 md:h-96 rounded-full overflow-hidden border-4 border-white shadow-xl">
-            <img 
-              src={profilePic} 
-              alt="Ayush Sharma" 
-              className="w-full h-full object-cover object-center scale-115" 
-            />
-          </div>
+        <div className="hero-img flex flex-2 justify-center items-center">
+          <img
+            src={ProfilePic}
+            alt=""
+            className=" max-w-70 shadow-lg rounded-full"
+          />
         </div>
-      </main>
-   
- 
-    </>)
-
+      </div>
+    </>
+  );
 }
 
 export default Home;
